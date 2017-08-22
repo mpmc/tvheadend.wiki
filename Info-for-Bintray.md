@@ -9,16 +9,17 @@ Available from this repository:-
 **Tvheadend 4.2.3**
 
 * Raspbian Jessie - armhf
+* Raspbian Stretch - armhf
 
 **Tvheadend unstable**
 
 * Raspbian Jessie - armhf
-* Debian Stretch and Sid - amd64
+* Raspbian Stretch - armhf
+* Debian Stretch and Sid - amd64 - **The main repo now supports Stretch, please use that instead. I'll continue to build them here too however.**
 * Ubuntu Artful Aardvark - amd64
 
 **Coming soon**
 
-* Raspbian Stretch - armhf
 * Debian (and Armbian) Stretch - armhf
 
 **Some notes**

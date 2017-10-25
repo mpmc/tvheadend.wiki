@@ -6,16 +6,16 @@ To get set-up, press the "Set me up" button for details.
 
 Available from this repository:-
 
-**Tvheadend 4.2.3**
+**Tvheadend 4.2.4**
 
 * Raspbian Jessie - armhf
 * Raspbian Stretch - armhf
 
 **Tvheadend unstable**
 
-* Raspbian Jessie - armhf
+* Raspbian Jessie - armhf **Doozer now supports both Raspbian Stretch and Jessie. If you're using unstable please switch to the main repo. I'll continue to build them here too though.** 
 * Raspbian Stretch - armhf
-* Debian Stretch and Sid - amd64 - **The main repo now supports Stretch, please use that instead. I'll continue to build them here too however.**
+* Debian Stretch and Sid - amd64 - **Doozer now supports Stretch, please use that instead. I'll continue to build them here too though.**
 * Ubuntu Artful Aardvark - amd64
 
 **Coming soon**
@@ -24,9 +24,7 @@ Available from this repository:-
 
 **Some notes**
 
-* Debian Stretch and Sid packages are built using Travis-CI and Docker, thus there are no i386 builds. I'm looking at alternative solutions to overcome this. 
-
-* Additionally the version numbering for Debian Stretch/Sid slightly differs to the main repo due to the fact that I'm using my own fork of Tvheadend master with commits for the build system. Rest assured there are no other changes, you can view the fork [here](https://github.com/mpmc/tvheadend/tree/travis).
+* The version numbering for Debian Stretch/Sid slightly differs to the main repo due to the fact that I'm using my own fork of Tvheadend master with commits for the build system. Rest assured there are no other changes, you can view the fork [here](https://github.com/mpmc/tvheadend/tree/travis).
 
 * Raspbian builds are done on a Raspberry Pi 2 in a chroot using the main Tvheadend git repo. They are done manually to avoid potential issues.
 

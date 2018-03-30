@@ -24,7 +24,7 @@ Available from this repository:-
 
 * I've had to disable uploading of builds for sid & artful due to bintray api overuse, sorry!
 
-* Raspbian builds are done on a two Raspberry Pi 2's in a chroot using the main Tvheadend git repo. They are done manually to avoid potential issues.
+* Raspbian builds are done on two Raspberry Pi 2's in a chroot using the main Tvheadend git repo. They're triggered nightly at 2AM UK time.
 
 **Help**
 
